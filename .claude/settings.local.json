@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m pip install -r /home/kaito/project/AI-code-review/requirements.txt -q)",
+      "Bash(curl -LsSf https://astral.sh/uv/install.sh)",
+      "Bash(sh)",
+      "WebSearch"
+    ]
+  }
+}
